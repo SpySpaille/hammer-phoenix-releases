@@ -17,7 +17,7 @@
 
 ## What it does
 
-| | |
+| Feature | What you get |
 |---|---|
 | **Live lighting** | The 3D view shows the map with its light, shadows, water and sky, and follows every edit. |
 | **Play Preview** | Walk in the map with collision, sounds, doors and entities, without starting the game. |
